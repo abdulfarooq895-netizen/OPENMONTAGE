@@ -1,0 +1,6 @@
+{
+  "name": "openmontage",
+  "version": "1.0.0",
+  "description": "YouTube agent skill: turn clips, photos and music into a finished montage or Short with ffmpeg, from a JSON edit plan.",
+  "keywords": ["youtube", "shorts", "video", "montage", "ffmpeg", "editing"]
+}

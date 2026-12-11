@@ -1,0 +1,25 @@
+{
+  "output": "espresso_short.mp4",
+  "aspect": "9:16",
+  "height": 1920,
+  "fps": 30,
+  "fit": "blur",
+  "bpm": 120,
+  "transition": { "type": "fade", "duration": 0.3 },
+  "keep_clip_audio": true,
+  "clips": [
+    { "src": "media/pour.mp4", "in": 3.2, "beats": 4 },
+    { "src": "media/grinder.mp4", "in": 0, "beats": 4, "transition": { "type": "cut" } },
+    { "src": "media/tamp.mp4", "in": 1.5, "out": 3.5, "speed": 1.25 },
+    { "src": "media/latte.jpg", "duration": 2.5, "kenburns": "in" },
+    { "src": "media/sip.mp4", "in": 0.5, "beats": 6, "transition": { "type": "slideleft", "duration": 0.25 } },
+    { "color": "#111111", "duration": 1.5 }
+  ],
+  "text": [
+    { "text": "3 ESPRESSO\nMISTAKES", "start": 0, "end": 2.2, "position": "center", "size": 110, "box": true },
+    { "text": "Full guide on the channel", "start": 11.5, "position": "center", "size": 64 }
+  ],
+  "music": { "src": "media/track.mp3", "start": 0, "volume": 0.4, "fade_out": 1.5, "duck": true },
+  "fade_in": 0.2,
+  "fade_out": 0.6
+}

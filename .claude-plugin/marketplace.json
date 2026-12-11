@@ -1,0 +1,11 @@
+{
+  "name": "openmontage",
+  "owner": { "name": "abdulfarooq895-netizen" },
+  "plugins": [
+    {
+      "name": "openmontage",
+      "source": "./",
+      "description": "Turn clips, photos and music into a YouTube montage or Short with ffmpeg."
+    }
+  ]
+}
